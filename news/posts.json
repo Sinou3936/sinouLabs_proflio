@@ -1,5 +1,17 @@
 [
   {
+    "slug": "2026-12-02-aws-amplify-flat-rate",
+    "title": "[AI소식지 #17] AWS 새 Amplify 공개, 정액제와 지출 상한이 1인 개발에 주는 의미",
+    "date": "2026-12-02",
+    "tags": [
+      "AWS",
+      "Amplify",
+      "백엔드",
+      "클라우드",
+      "비용관리"
+    ]
+  },
+  {
     "slug": "2026-11-30-openai-apple-countersuit",
     "title": "[AI소식지 #16] OpenAI, Apple에 반소… 협력과 경쟁 사이의 플랫폼 의존",
     "date": "2026-11-30",
