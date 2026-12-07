@@ -1,5 +1,17 @@
 [
   {
+    "slug": "2026-12-07-ai-cryptography-weakness-nsa",
+    "title": "[AI소식지 #19] AI가 찾은 인터넷 암호 약점, 앱 개발자는 무엇을 점검할까",
+    "date": "2026-12-07",
+    "tags": [
+      "보안",
+      "암호",
+      "양자내성암호",
+      "OpenAI",
+      "Anthropic"
+    ]
+  },
+  {
     "slug": "2026-12-04-android-december-drop-family",
     "title": "[AI소식지 #18] 안드로이드 12월 드롭, 가족 관리에 AI 도우미가 들어왔습니다",
     "date": "2026-12-04",
