@@ -1,5 +1,17 @@
 [
   {
+    "slug": "2026-12-09-cloudflare-ai-discovery-default",
+    "title": "[AI소식지 #20] Cloudflare, 사이트 정보 공유를 기본 켜짐으로 전환: 무엇이 나갈지 기본값이 정합니다",
+    "date": "2026-12-09",
+    "tags": [
+      "Cloudflare",
+      "AI 검색",
+      "웹",
+      "기본값",
+      "개인정보"
+    ]
+  },
+  {
     "slug": "2026-12-07-ai-cryptography-weakness-nsa",
     "title": "[AI소식지 #19] AI가 찾은 인터넷 암호 약점, 앱 개발자는 무엇을 점검할까",
     "date": "2026-12-07",
