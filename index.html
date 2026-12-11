@@ -66,7 +66,10 @@
     .strength p{margin:0; font-size:15px; color:var(--muted)}
 
     /* products */
-    .grid{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px}
+    .grid{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:20px}
+    .grid .media{height:160px}
+    .grid .media img{width:104px; height:104px; border-radius:24px}
+    .grid .name{font-size:24px}
     .card{background:var(--surface); border:1px solid var(--line); border-radius:20px; overflow:hidden; display:flex; flex-direction:column}
     .media{height:188px; background:var(--media); border-bottom:1px solid var(--line); display:flex; align-items:center; justify-content:center}
     .media img{width:128px; height:128px; border-radius:28px; box-shadow:0 10px 28px rgba(0,0,0,.12)}
@@ -165,17 +168,17 @@
     @media (max-width:860px){
       .hero{padding:64px 0 48px}
       .strengths{grid-template-columns:1fr}
-      .grid{grid-template-columns:1fr}
+      .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
       .points{grid-template-columns:1fr}
       .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
       nav a{margin-left:16px}
       .news-grid{grid-template-columns:1fr}
-      .grid{grid-template-columns:1fr}
     }
     @media (max-width:760px){
       .info{grid-template-columns:1fr}
       .block{padding:52px 0}
       .steps{grid-template-columns:1fr}
+      .grid{grid-template-columns:1fr}
     }
   </style>
 </head>
@@ -286,6 +289,9 @@
             </ul>
             <div class="links">
               <a href="https://github.com/Sinou3936/StockControl">GitHub에서 보기</a>
+            </div>
+          </div>
+        </article>
 
         <article class="card">
           <div class="media"><img src="assets/checkinapp-icon.png" alt="CheckInApp 앱 아이콘"></div>
