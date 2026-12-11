@@ -52,6 +52,7 @@
 - #18 모바일 / Google (Android, Family Link)
 - #19 보안·정책 / OpenAI, Anthropic
 - #20 웹·프론트엔드 / Cloudflare
+- #21 AI 에이전트·자동화 / Google (Gemini agent, Workspace)
 
 ## 글 추가 방법
 1. `news/posts/_template.md`를 `news/posts/<slug>.md`로 복사해서 본문 작성

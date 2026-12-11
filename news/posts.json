@@ -1,5 +1,15 @@
 [
   {
+    "slug": "2026-12-11-google-gemini-agent-minis",
+    "title": "[AI소식지 #21] Google, 이메일 주소를 가진 AI 동료 '미니' 공개 - 에이전트에게도 신분증이 생겼습니다",
+    "date": "2026-12-11",
+    "tags": [
+      "Gemini agent",
+      "AI 에이전트",
+      "Google Workspace"
+    ]
+  },
+  {
     "slug": "2026-12-09-cloudflare-ai-discovery-default",
     "title": "[AI소식지 #20] Cloudflare, 사이트 정보 공유를 기본 켜짐으로 전환: 무엇이 나갈지 기본값이 정합니다",
     "date": "2026-12-09",
