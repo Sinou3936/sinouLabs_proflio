@@ -1,5 +1,16 @@
 [
   {
+    "slug": "2026-12-14-openai-gpt-6-3-astra",
+    "title": "[AI소식지 #22] GPT-6.3 Astra 출시, 가격은 그대로 두고 소리·영상을 바로 읽는다",
+    "date": "2026-12-14",
+    "tags": [
+      "OpenAI",
+      "GPT-6.3 Astra",
+      "멀티모달",
+      "API"
+    ]
+  },
+  {
     "slug": "2026-12-11-google-gemini-agent-minis",
     "title": "[AI소식지 #21] Google, 이메일 주소를 가진 AI 동료 '미니' 공개 - 에이전트에게도 신분증이 생겼습니다",
     "date": "2026-12-11",
