@@ -65,6 +65,13 @@
     .strength h3{font-size:19px; font-weight:800; letter-spacing:-.02em; margin:0 0 8px}
     .strength p{margin:0; font-size:15px; color:var(--muted)}
 
+    /* community: 카카오톡 오픈채팅 띠 배너 */
+    .community{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px 24px; background:var(--surface); border:1px solid var(--line); border-radius:18px; padding:22px 26px; margin:0 0 72px}
+    .community strong{display:block; font-size:17px; margin-bottom:4px}
+    .community span{font-size:15px; color:var(--muted)}
+    .community a{font-size:15px; font-weight:600; color:var(--ink); border:1px solid var(--line); border-radius:10px; padding:10px 18px; text-decoration:none; white-space:nowrap}
+    .community a:hover{border-color:var(--accent)}
+
     /* products */
     .grid{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:20px}
     .grid .media{height:160px}
@@ -234,6 +241,15 @@
         </article>
       </div>
     </section>
+
+    <!-- 카카오톡 오픈채팅 안내 (여러 명이 보는 방이라 개인정보 담긴 문의는 문의 폼으로) -->
+    <aside class="community" aria-label="카카오톡 오픈채팅">
+      <div>
+        <strong>1인 개발자 소통방</strong>
+        <span>카카오톡 오픈채팅에서 앱 개발과 AI 이야기를 가볍게 나눠요.</span>
+      </div>
+      <a href="https://open.kakao.com/o/shmwMEYi" target="_blank" rel="noopener">오픈채팅 참여하기</a>
+    </aside>
 
     <section id="products" class="block">
       <p class="eyebrow">Products</p>
