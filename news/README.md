@@ -54,6 +54,7 @@
 - #20 웹·프론트엔드 / Cloudflare
 - #21 AI 에이전트·자동화 / Google (Gemini agent, Workspace)
 - #22 AI 모델·서비스 / OpenAI
+- #23 개발 도구·AI 코딩 / GitHub
 
 ## 글 추가 방법
 1. `news/posts/_template.md`를 `news/posts/<slug>.md`로 복사해서 본문 작성
