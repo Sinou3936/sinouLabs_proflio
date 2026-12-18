@@ -1,5 +1,16 @@
 [
   {
+    "slug": "2026-12-18-cloudflare-workers-ai-model-alias",
+    "title": "[AI소식지 #24] Cloudflare Workers AI의 DeepSeek 모델 자동 전환, 이름이 같아도 출력은 검증해야",
+    "date": "2026-12-18",
+    "tags": [
+      "Cloudflare",
+      "Workers AI",
+      "DeepSeek",
+      "서버리스"
+    ]
+  },
+  {
     "slug": "2026-12-16-github-copilot-cloud-computer-use",
     "title": "[AI소식지 #23] GitHub Copilot, 클라우드에서 앱을 직접 실행 - 검토는 결과 화면부터",
     "date": "2026-12-16",
