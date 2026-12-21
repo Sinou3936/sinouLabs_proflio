@@ -1,5 +1,17 @@
 [
   {
+    "slug": "2026-12-21-mistral-5-nano-flash-open-weight",
+    "title": "[AI소식지 #25] Mistral 5 Nano·Flash 오픈 웨이트 공개, 가격보다 갈아 끼울 수 있다는 점이 반갑습니다",
+    "date": "2026-12-21",
+    "tags": [
+      "Mistral",
+      "오픈웨이트",
+      "NVIDIA",
+      "AI모델",
+      "비용"
+    ]
+  },
+  {
     "slug": "2026-12-18-cloudflare-workers-ai-model-alias",
     "title": "[AI소식지 #24] Cloudflare Workers AI의 DeepSeek 모델 자동 전환, 이름이 같아도 출력은 검증해야",
     "date": "2026-12-18",

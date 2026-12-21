@@ -56,6 +56,7 @@
 - #22 AI 모델·서비스 / OpenAI
 - #23 개발 도구·AI 코딩 / GitHub
 - #24 백엔드·클라우드 / Cloudflare
+- #25 AI 모델·서비스 / Mistral AI
 
 ## 글 추가 방법
 1. `news/posts/_template.md`를 `news/posts/<slug>.md`로 복사해서 본문 작성
