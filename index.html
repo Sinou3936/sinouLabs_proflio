@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>시노우랩스 (SinouLabs)</title>
   <meta name="description" content="시니어와 가족을 위한 생활 앱을 만드는 1인 개발 스튜디오, 시노우랩스입니다.">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
   <style>
     :root{
       --ground:#F6F7F5; --surface:#FFFFFF; --ink:#16191A; --muted:#6B716E; --faint:#A3A9A6;
@@ -26,7 +26,7 @@
     *{box-sizing:border-box}
     body{
       margin:0; background:var(--ground); color:var(--ink);
-      font-family:"Pretendard",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+      font-family:"Pretendard Variable","Pretendard",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
       line-height:1.7; -webkit-font-smoothing:antialiased;
     }
     a:focus-visible{outline:2px solid var(--accent); outline-offset:3px; border-radius:4px}
@@ -193,7 +193,7 @@
 <body>
   <header class="topbar">
     <div class="wrap bar">
-      <a class="brand" href="#top"><img src="assets/logo.png" alt="SinouLabs"></a>
+      <a class="brand" href="#top"><img src="assets/logo.webp" width="600" height="199" alt="SinouLabs"></a>
       <nav>
         <a href="#products">Products</a>
         <a href="#difference">Features</a>
@@ -207,14 +207,14 @@
   <main id="top" class="wrap">
     <section class="hero">
       <div>
-        <img class="hero-logo" src="assets/logo.png" alt="SinouLabs">
+        <img class="hero-logo" src="assets/logo.webp" width="600" height="199" alt="SinouLabs">
         <h1>사람의 일상을 조금<br>더 편하게 만드는 앱을 만듭니다.</h1>
         <p class="lead">기획, 디자인, 개발, 배포까지 혼자 맡아 만듭니다.</p>
         <div class="hero-apps">
-          <a href="#products"><img src="assets/yakbom-icon.png" alt="약봄 앱 아이콘"><span>약봄</span></a>
-          <a href="#products"><img src="assets/hobbyhub-icon.png" alt="하비허브 앱 아이콘"><span>하비허브</span></a>
-          <a href="#products"><img src="assets/stockcontrol-icon.png" alt="재고관리 앱 아이콘"><span>재고관리</span></a>
-          <a href="#products"><img src="assets/checkinapp-icon.png" alt="CheckInApp 앱 아이콘"><span>CheckInApp</span></a>
+          <a href="#products"><img src="assets/yakbom-icon.webp" width="256" height="256" alt="약봄 앱 아이콘"><span>약봄</span></a>
+          <a href="#products"><img src="assets/hobbyhub-icon.webp" width="256" height="256" alt="하비허브 앱 아이콘"><span>하비허브</span></a>
+          <a href="#products"><img src="assets/stockcontrol-icon.png" width="512" height="512" alt="재고관리 앱 아이콘"><span>재고관리</span></a>
+          <a href="#products"><img src="assets/checkinapp-icon.png" width="512" height="512" alt="CheckInApp 앱 아이콘"><span>CheckInApp</span></a>
         </div>
       </div>
     </section>
@@ -255,7 +255,7 @@
       <p class="eyebrow">Products</p>
       <div class="grid">
         <article class="card">
-          <div class="media"><img src="assets/yakbom-icon.png" alt="약봄 앱 아이콘"></div>
+          <div class="media"><img src="assets/yakbom-icon.webp" width="256" height="256" alt="약봄 앱 아이콘"></div>
           <div class="body">
             <span class="status">Google Play 출시</span>
             <h3 class="name">약봄</h3>
@@ -274,7 +274,7 @@
         </article>
 
         <article class="card">
-          <div class="media"><img src="assets/hobbyhub-icon.png" alt="하비허브 앱 아이콘"></div>
+          <div class="media"><img src="assets/hobbyhub-icon.webp" width="256" height="256" alt="하비허브 앱 아이콘"></div>
           <div class="body">
             <span class="status">Google Play 출시</span>
             <h3 class="name">하비허브</h3>
@@ -293,7 +293,7 @@
           </div>
         </article>
         <article class="card">
-          <div class="media"><img src="assets/stockcontrol-icon.png" alt="재고관리 앱 아이콘"></div>
+          <div class="media"><img src="assets/stockcontrol-icon.png" width="512" height="512" alt="재고관리 앱 아이콘"></div>
           <div class="body">
             <span class="status">시연 버전</span>
             <h3 class="name">재고관리</h3>
@@ -311,7 +311,7 @@
         </article>
 
         <article class="card">
-          <div class="media"><img src="assets/checkinapp-icon.png" alt="CheckInApp 앱 아이콘"></div>
+          <div class="media"><img src="assets/checkinapp-icon.png" width="512" height="512" alt="CheckInApp 앱 아이콘"></div>
           <div class="body">
             <span class="status">개인 프로젝트 · Windows</span>
             <h3 class="name">CheckInApp</h3>
@@ -342,9 +342,9 @@
         <h2>알림을 놓치지 않게,<br>기록은 가족에게.</h2>
         <p class="intro">복약 알림은 보는 것만으로 행동을 이끌어야 합니다. 약봄은 그 한 순간에 집중했습니다.</p>
         <div class="shots">
-          <figure><img src="assets/yakbom-alarm.jpg" alt="약봄 복약 알림 화면" loading="lazy"></figure>
-          <figure><img src="assets/yakbom-home.jpg" alt="약봄 홈 화면, 시간대별 복용 현황" loading="lazy"></figure>
-          <figure><img src="assets/yakbom-settings.jpg" alt="약봄 설정 화면, Google 계정 연결과 보호자 관리" loading="lazy"></figure>
+          <figure><img src="assets/yakbom-alarm.jpg" width="1080" height="2400" alt="약봄 복약 알림 화면" loading="lazy"></figure>
+          <figure><img src="assets/yakbom-home.jpg" width="1080" height="2400" alt="약봄 홈 화면, 시간대별 복용 현황" loading="lazy"></figure>
+          <figure><img src="assets/yakbom-settings.jpg" width="1080" height="2400" alt="약봄 설정 화면, Google 계정 연결과 보호자 관리" loading="lazy"></figure>
         </div>
         <ul class="points">
           <li>
@@ -366,9 +366,9 @@
         <h2>기록하고, 나누고,<br>함께 성장하는 취미 커뮤니티.</h2>
         <p class="intro">취미 활동을 기록하면 XP와 레벨로 성장이 보이고, 같은 관심사의 사람들과 이야기할 수 있습니다.</p>
         <div class="shots">
-          <figure><img src="assets/hobbyhub-main.png" alt="하비허브 메인 피드" loading="lazy"></figure>
-          <figure><img src="assets/hobbyhub-chats.png" alt="하비허브 채팅 화면" loading="lazy"></figure>
-          <figure><img src="assets/hobbyhub-growth.png" alt="하비허브 성장 화면, XP와 레벨" loading="lazy"></figure>
+          <figure><img src="assets/hobbyhub-main.png" width="900" height="1600" alt="하비허브 메인 피드" loading="lazy"></figure>
+          <figure><img src="assets/hobbyhub-chats.png" width="900" height="1600" alt="하비허브 채팅 화면" loading="lazy"></figure>
+          <figure><img src="assets/hobbyhub-growth.png" width="900" height="1600" alt="하비허브 성장 화면, XP와 레벨" loading="lazy"></figure>
         </div>
         <ul class="points">
           <li>
@@ -390,10 +390,10 @@
         <h2>매장마다 기록하고,<br>재고는 한눈에.</h2>
         <p class="intro">입고, 폐기, 마감 실사를 매장 PC와 휴대폰에서 기록하고, 부족한 품목은 바로 발주서로 만듭니다.</p>
         <div class="shots">
-          <figure><img src="assets/stockcontrol-stock.png" alt="재고관리 재고 조회 화면, 품목별 재고 수량" loading="lazy"></figure>
-          <figure><img src="assets/stockcontrol-inbound.png" alt="재고관리 입고 등록 화면, 구매 단위를 기본 단위로 환산" loading="lazy"></figure>
-          <figure><img src="assets/stockcontrol-count.png" alt="재고관리 마감 실사 화면, 이론 재고와 실사 수량의 차이 확인" loading="lazy"></figure>
-          <figure><img src="assets/stockcontrol-order.png" alt="재고관리 발주서 만들기 화면, PDF와 엑셀 저장" loading="lazy"></figure>
+          <figure><img src="assets/stockcontrol-stock.png" width="830" height="715" alt="재고관리 재고 조회 화면, 품목별 재고 수량" loading="lazy"></figure>
+          <figure><img src="assets/stockcontrol-inbound.png" width="828" height="718" alt="재고관리 입고 등록 화면, 구매 단위를 기본 단위로 환산" loading="lazy"></figure>
+          <figure><img src="assets/stockcontrol-count.png" width="828" height="715" alt="재고관리 마감 실사 화면, 이론 재고와 실사 수량의 차이 확인" loading="lazy"></figure>
+          <figure><img src="assets/stockcontrol-order.png" width="831" height="717" alt="재고관리 발주서 만들기 화면, PDF와 엑셀 저장" loading="lazy"></figure>
         </div>
         <ul class="points">
           <li>
@@ -415,9 +415,9 @@
         <h2>QR 하나로 등원과 하원을,<br>외부 서버 없이.</h2>
         <p class="intro">카운터 PC 한 대에서 관리자 앱과 체크인 서버가 함께 돌고, 회원은 같은 와이파이에서 자기 폰으로 출결을 남깁니다.</p>
         <div class="shots">
-          <figure><img src="assets/checkinapp-dashboard.jpg" alt="CheckInApp 실시간 현황 화면, 카운터에 띄우는 체크인 QR" loading="lazy"></figure>
-          <figure><img src="assets/checkinapp-verify.jpg" alt="CheckInApp 폰 체크인 화면, 이름 선택과 학부모 연락처 뒷 4자리 입력" loading="lazy"></figure>
-          <figure><img src="assets/checkinapp-minstay.jpg" alt="CheckInApp 폰 체크인 화면, 최소 체류 시간 전이라 하원이 막힌 안내" loading="lazy"></figure>
+          <figure><img src="assets/checkinapp-dashboard.jpg" width="884" height="840" alt="CheckInApp 실시간 현황 화면, 카운터에 띄우는 체크인 QR" loading="lazy"></figure>
+          <figure><img src="assets/checkinapp-verify.jpg" width="388" height="840" alt="CheckInApp 폰 체크인 화면, 이름 선택과 학부모 연락처 뒷 4자리 입력" loading="lazy"></figure>
+          <figure><img src="assets/checkinapp-minstay.jpg" width="388" height="840" alt="CheckInApp 폰 체크인 화면, 최소 체류 시간 전이라 하원이 막힌 안내" loading="lazy"></figure>
         </div>
         <ul class="points">
           <li>

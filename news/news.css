@@ -12,7 +12,7 @@
 *{box-sizing:border-box}
 body{
   margin:0; background:var(--ground); color:var(--ink);
-  font-family:"Pretendard",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  font-family:"Pretendard Variable","Pretendard",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
   line-height:1.7; -webkit-font-smoothing:antialiased;
 }
 a:focus-visible{outline:2px solid var(--accent); outline-offset:3px; border-radius:4px}
