@@ -60,6 +60,7 @@
 - #26 보안·정책 / JFrog
 - #27 개발 도구·AI 코딩 / Google (Antigravity)
 - #28 일상 AI 서비스 / Science 연구 (Weill Cornell Medicine, Harvard Medical School)
+- #29 보안·정책 / Anthropic
 
 ## 글 추가 방법
 1. `news/posts/_template.md`를 `news/posts/<slug>.md`로 복사해서 본문 작성
